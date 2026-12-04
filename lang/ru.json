@@ -201,7 +201,6 @@
  "Suche wiederholen": "Повторить поиск",
  "Bei Miles &amp; More anmelden": "Войти в Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Выйти из Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "Вход выполняется в отдельном окне. Как только вы вернетесь сюда, поиск будет повторен. Его также можно в любой момент запустить вручную кнопкой.",
  "Falls nichts davon hilft:": "Если ничего из этого не помогает:",
  "Originalmeldung der Seite: <code>{text}</code>": "Исходное сообщение страницы: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Выйти здесь нельзя",
@@ -554,5 +553,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Слишком много сообщений. Повторите через минуту.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Не удалось отправить. Повторите позже.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Поиск не удался (проверка безопасности Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Запрос календаря отклонен: проверка безопасности Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Запрос календаря отклонен: проверка безопасности Cloudflare (HTTP {http}).",
+ "Anmelden": "Войти",
+ "Nicht mehr angemeldet": "Сеанс входа истёк",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Войдите снова, после этого поиск здесь загрузится заново.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Войдите в новом окне. После этого поиск здесь загрузится заново.",
+ "Angemeldet. Die Suche lädt neu …": "Вход выполнен. Поиск загружается заново …"
 }

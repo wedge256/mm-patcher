@@ -83,7 +83,7 @@ right of the results page.
 
 - **Search limit at a glance**
 
-  M&M allows about 37 searches per IP address and hour; after that the address is blocked for an
+  M&M allows about 50 searches per IP address and hour; after that the address is blocked for an
   hour. A counter shows where you stand and can be reset after an IP change.
 
 ### Calendar

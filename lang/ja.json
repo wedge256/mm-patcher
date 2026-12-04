@@ -201,7 +201,6 @@
  "Suche wiederholen": "検索を再実行",
  "Bei Miles &amp; More anmelden": "Miles &amp; Moreにログイン",
  "Bei Miles &amp; More abmelden": "Miles &amp; Moreからログアウト",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "ログインは別ウィンドウで行われます。ここに戻ると検索が再実行されます。ボタンでいつでも手動で開始することもできます。",
  "Falls nichts davon hilft:": "これで解決しない場合：",
  "Originalmeldung der Seite: <code>{text}</code>": "ページの元のメッセージ：<code>{text}</code>",
  "Abmelden hier nicht möglich": "ここではログアウトできません",
@@ -515,5 +514,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "報告が多すぎます。1 分後にもう一度お試しください。",
  "Senden fehlgeschlagen. Später erneut versuchen.": "送信に失敗しました。後でもう一度お試しください。",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "検索に失敗しました（Cloudflareのセキュリティチェック、HTTP {http}）。",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "カレンダーの照会が拒否されました：Cloudflareのセキュリティチェック（HTTP {http}）。"
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "カレンダーの照会が拒否されました：Cloudflareのセキュリティチェック（HTTP {http}）。",
+ "Anmelden": "ログイン",
+ "Nicht mehr angemeldet": "ログイン状態が切れました",
+ "Neu anmelden, danach lädt die Suche hier neu.": "再度ログインすると、ここで検索が再読み込みされます。",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "新しいウィンドウでログインしてください。その後、ここで検索が再読み込みされます。",
+ "Angemeldet. Die Suche lädt neu …": "ログインしました。検索を再読み込みしています…"
 }

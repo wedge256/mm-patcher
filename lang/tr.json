@@ -202,7 +202,6 @@
  "Suche wiederholen": "Aramayı tekrarla",
  "Bei Miles &amp; More anmelden": "Miles &amp; More’da oturum aç",
  "Bei Miles &amp; More abmelden": "Miles &amp; More’dan çıkış yap",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "Oturum açma ayrı bir pencerede yapılır. Buraya döndüğünüzde arama tekrarlanır. Düğmeyle istediğiniz zaman elle de başlatabilirsiniz.",
  "Falls nichts davon hilft:": "Bunların hiçbiri işe yaramazsa:",
  "Originalmeldung der Seite: <code>{text}</code>": "Sayfanın özgün mesajı: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Burada çıkış yapılamıyor",
@@ -528,5 +527,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Çok fazla bildirim. Bir dakika sonra tekrar deneyin.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Gönderilemedi. Daha sonra tekrar deneyin.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Arama başarısız (Cloudflare güvenlik kontrolü, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Takvim isteği reddedildi: Cloudflare güvenlik kontrolü (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Takvim isteği reddedildi: Cloudflare güvenlik kontrolü (HTTP {http}).",
+ "Anmelden": "Giriş yap",
+ "Nicht mehr angemeldet": "Oturumunuz kapandı",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Tekrar giriş yapın, ardından arama burada yeniden yüklenir.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Yeni pencerede giriş yapın. Ardından arama burada yeniden yüklenir.",
+ "Angemeldet. Die Suche lädt neu …": "Giriş yapıldı. Arama yeniden yükleniyor …"
 }

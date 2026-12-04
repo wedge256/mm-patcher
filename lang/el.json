@@ -200,7 +200,6 @@
  "Suche wiederholen": "Επανάληψη αναζήτησης",
  "Bei Miles &amp; More anmelden": "Σύνδεση στη Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Αποσύνδεση από τη Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "Η σύνδεση γίνεται σε ξεχωριστό παράθυρο. Μόλις επιστρέψετε εδώ, η αναζήτηση επαναλαμβάνεται. Μπορείτε επίσης να την ξεκινήσετε οποτεδήποτε με το κουμπί.",
  "Falls nichts davon hilft:": "Αν τίποτα από αυτά δεν βοηθά:",
  "Originalmeldung der Seite: <code>{text}</code>": "Αρχικό μήνυμα της σελίδας: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Η αποσύνδεση δεν είναι δυνατή εδώ",
@@ -528,5 +527,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Πάρα πολλές αναφορές. Δοκιμάστε ξανά σε ένα λεπτό.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Η αποστολή απέτυχε. Δοκιμάστε ξανά αργότερα.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Η αναζήτηση απέτυχε (έλεγχος ασφαλείας του Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Το αίτημα ημερολογίου απορρίφθηκε: έλεγχος ασφαλείας του Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Το αίτημα ημερολογίου απορρίφθηκε: έλεγχος ασφαλείας του Cloudflare (HTTP {http}).",
+ "Anmelden": "Σύνδεση",
+ "Nicht mehr angemeldet": "Δεν είστε πλέον συνδεδεμένοι",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Συνδεθείτε ξανά και η αναζήτηση θα φορτωθεί ξανά εδώ.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Σύνδεση στο νέο παράθυρο. Στη συνέχεια η αναζήτηση θα φορτωθεί ξανά εδώ.",
+ "Angemeldet. Die Suche lädt neu …": "Συνδεθήκατε. Η αναζήτηση φορτώνεται ξανά …"
 }

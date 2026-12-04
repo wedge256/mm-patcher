@@ -204,7 +204,6 @@
  "Suche wiederholen": "Powtórz wyszukiwanie",
  "Bei Miles &amp; More anmelden": "Zaloguj się w Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Wyloguj się z Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "Logowanie odbywa się w osobnym oknie. Gdy tu wrócisz, wyszukiwanie zostanie powtórzone. Możesz je też w każdej chwili uruchomić ręcznie tym przyciskiem.",
  "Falls nichts davon hilft:": "Jeśli nic z tego nie pomaga:",
  "Originalmeldung der Seite: <code>{text}</code>": "Oryginalny komunikat strony: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Wylogowanie tutaj nie jest możliwe",
@@ -554,5 +553,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Zbyt wiele zgłoszeń. Spróbuj ponownie za minutę.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Wysyłanie nie powiodło się. Spróbuj ponownie później.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Wyszukiwanie nie powiodło się (kontrola bezpieczeństwa Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Zapytanie o kalendarz odrzucone: kontrola bezpieczeństwa Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Zapytanie o kalendarz odrzucone: kontrola bezpieczeństwa Cloudflare (HTTP {http}).",
+ "Anmelden": "Zaloguj się",
+ "Nicht mehr angemeldet": "Sesja logowania wygasła",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Zaloguj się ponownie, a wyszukiwanie zostanie tu ponownie wczytane.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Zaloguj się w nowym oknie. Następnie wyszukiwanie zostanie tu ponownie wczytane.",
+ "Angemeldet. Die Suche lädt neu …": "Zalogowano. Wyszukiwanie jest ponownie wczytywane …"
 }

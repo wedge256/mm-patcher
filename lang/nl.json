@@ -201,7 +201,6 @@
  "Suche wiederholen": "Zoekopdracht herhalen",
  "Bei Miles &amp; More anmelden": "Aanmelden bij Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Afmelden bij Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "De aanmelding verloopt in een eigen venster. Zodra u hier terugkeert, wordt de zoekopdracht herhaald. Met de knop kunt u hem ook altijd handmatig starten.",
  "Falls nichts davon hilft:": "Als niets hiervan helpt:",
  "Originalmeldung der Seite: <code>{text}</code>": "Oorspronkelijke melding van de pagina: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Afmelden is hier niet mogelijk",
@@ -528,5 +527,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Te veel meldingen. Probeer het over een minuut opnieuw.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Verzenden mislukt. Probeer het later opnieuw.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Zoeken mislukt (beveiligingscontrole van Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Kalenderaanvraag geweigerd: beveiligingscontrole van Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Kalenderaanvraag geweigerd: beveiligingscontrole van Cloudflare (HTTP {http}).",
+ "Anmelden": "Inloggen",
+ "Nicht mehr angemeldet": "Niet meer ingelogd",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Log opnieuw in, daarna wordt de zoekopdracht hier opnieuw geladen.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Log in via het nieuwe venster. Daarna wordt de zoekopdracht hier opnieuw geladen.",
+ "Angemeldet. Die Suche lädt neu …": "Ingelogd. De zoekopdracht wordt opnieuw geladen …"
 }

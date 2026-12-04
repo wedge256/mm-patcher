@@ -201,7 +201,6 @@
  "Suche wiederholen": "Ripeti ricerca",
  "Bei Miles &amp; More anmelden": "Accedi a Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Esci da Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "L’accesso avviene in una finestra separata. Appena torna qui, la ricerca viene ripetuta. Può anche avviarla in qualsiasi momento con il pulsante.",
  "Falls nichts davon hilft:": "Se nulla di tutto ciò aiuta:",
  "Originalmeldung der Seite: <code>{text}</code>": "Messaggio originale della pagina: <code>{text}</code>",
  "Abmelden hier nicht möglich": "Disconnessione non possibile qui",
@@ -541,5 +540,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Troppe segnalazioni. Riprova tra un minuto.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Invio non riuscito. Riprova più tardi.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Ricerca non riuscita (controllo di sicurezza di Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Richiesta del calendario rifiutata: controllo di sicurezza di Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Richiesta del calendario rifiutata: controllo di sicurezza di Cloudflare (HTTP {http}).",
+ "Anmelden": "Accedi",
+ "Nicht mehr angemeldet": "Accesso non più attivo",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Acceda di nuovo, poi la ricerca si ricarica qui.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Acceda nella nuova finestra. Poi la ricerca si ricarica qui.",
+ "Angemeldet. Die Suche lädt neu …": "Accesso effettuato. La ricerca si sta ricaricando …"
 }

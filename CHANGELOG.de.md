@@ -2,6 +2,19 @@
 
 [English](CHANGELOG.md)
 
+## 1.12.4 — 2026-12-04
+
+### Geändert
+
+- **Suchzähler rechnet mit dem Limit von 50 Suchen je Stunde**
+
+### Behoben
+
+- **Login über die Fehlerseite lud die Suche schon vor der Anmeldung neu**
+- **Eingeklappter Kalender ließ sich nicht mehr aufklappen**
+- **Unnötige Rückfrage beim Ändern der Suche**
+- **Sitzplan: Updates bei EVA und United**
+
 ## 1.12.3 — 2026-11-22
 
 ### Behoben

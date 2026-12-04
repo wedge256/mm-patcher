@@ -2,6 +2,19 @@
 
 [Deutsch](CHANGELOG.de.md)
 
+## 1.12.4 — 2026-12-04
+
+### Changed
+
+- **The search counter uses the limit of 50 searches per hour**
+
+### Fixed
+
+- **Signing in from the error page reloaded the search before the login was done**
+- **A collapsed calendar could no longer be expanded**
+- **Needless prompt when modifying a search**
+- **Seat map: updates for EVA and United**
+
 ## 1.12.3 — 2026-11-22
 
 ### Fixed

@@ -83,7 +83,7 @@ der Ergebnisseite.
 
 - **Suchlimit im Blick**
 
-  M&M erlaubt etwa 37 Suchen je IP-Adresse und Stunde, danach ist die Adresse für eine Stunde
+  M&M erlaubt etwa 50 Suchen je IP-Adresse und Stunde, danach ist die Adresse für eine Stunde
   gesperrt. Ein Zähler zeigt den Stand und lässt sich nach einem IP-Wechsel leeren.
 
 ### Kalender

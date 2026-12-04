@@ -201,7 +201,6 @@
  "Suche wiederholen": "검색 다시 하기",
  "Bei Miles &amp; More anmelden": "Miles &amp; More 로그인",
  "Bei Miles &amp; More abmelden": "Miles &amp; More 로그아웃",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "로그인은 별도 창에서 진행됩니다. 이곳으로 돌아오면 검색이 다시 실행됩니다. 버튼으로 언제든지 직접 시작할 수도 있습니다.",
  "Falls nichts davon hilft:": "이것으로 해결되지 않는 경우:",
  "Originalmeldung der Seite: <code>{text}</code>": "페이지의 원본 메시지: <code>{text}</code>",
  "Abmelden hier nicht möglich": "여기서는 로그아웃할 수 없습니다",
@@ -515,5 +514,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "신고가 너무 많습니다. 1분 후 다시 시도하세요.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "보내지 못했습니다. 나중에 다시 시도하세요.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "검색에 실패했습니다(Cloudflare 보안 확인, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "캘린더 조회가 거부되었습니다: Cloudflare 보안 확인(HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "캘린더 조회가 거부되었습니다: Cloudflare 보안 확인(HTTP {http}).",
+ "Anmelden": "로그인",
+ "Nicht mehr angemeldet": "로그인이 만료되었습니다",
+ "Neu anmelden, danach lädt die Suche hier neu.": "다시 로그인하면 여기에서 검색이 다시 로드됩니다.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "새 창에서 로그인하세요. 그런 다음 여기에서 검색이 다시 로드됩니다.",
+ "Angemeldet. Die Suche lädt neu …": "로그인되었습니다. 검색을 다시 로드하는 중 …"
 }

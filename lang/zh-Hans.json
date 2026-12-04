@@ -200,7 +200,6 @@
  "Suche wiederholen": "重新搜索",
  "Bei Miles &amp; More anmelden": "登录Miles &amp; More",
  "Bei Miles &amp; More abmelden": "退出Miles &amp; More登录",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "登录在单独的窗口中进行。您一回到这里，就会重新搜索。也可以随时通过按钮手动启动。",
  "Falls nichts davon hilft:": "如果以上都无效：",
  "Originalmeldung der Seite: <code>{text}</code>": "页面的原始消息：<code>{text}</code>",
  "Abmelden hier nicht möglich": "此处无法退出登录",
@@ -515,5 +514,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "报告过多。请一分钟后重试。",
  "Senden fehlgeschlagen. Später erneut versuchen.": "发送失败。请稍后重试。",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "搜索失败（Cloudflare 安全检查，HTTP {http}）。",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "日历查询被拒绝：Cloudflare 安全检查（HTTP {http}）。"
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "日历查询被拒绝：Cloudflare 安全检查（HTTP {http}）。",
+ "Anmelden": "登录",
+ "Nicht mehr angemeldet": "登录已失效",
+ "Neu anmelden, danach lädt die Suche hier neu.": "请重新登录，之后搜索将在此处重新加载。",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "请在新窗口中登录。之后搜索将在此处重新加载。",
+ "Angemeldet. Die Suche lädt neu …": "已登录。正在重新加载搜索…"
 }

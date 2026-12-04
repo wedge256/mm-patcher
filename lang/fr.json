@@ -202,7 +202,6 @@
  "Suche wiederholen": "Répéter la recherche",
  "Bei Miles &amp; More anmelden": "Se connecter à Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Se déconnecter de Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "La connexion s’effectue dans une fenêtre séparée. Dès que vous revenez ici, la recherche est répétée. Vous pouvez aussi la lancer à tout moment avec le bouton.",
  "Falls nichts davon hilft:": "Si rien de tout cela n’aide :",
  "Originalmeldung der Seite: <code>{text}</code>": "Message d’origine de la page : <code>{text}</code>",
  "Abmelden hier nicht möglich": "Déconnexion impossible ici",
@@ -541,5 +540,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Trop de signalements. Réessayer dans une minute.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Échec de l’envoi. Réessayer plus tard.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "Échec de la recherche (contrôle de sécurité de Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Requête du calendrier refusée : contrôle de sécurité de Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Requête du calendrier refusée : contrôle de sécurité de Cloudflare (HTTP {http}).",
+ "Anmelden": "Connexion",
+ "Nicht mehr angemeldet": "Vous n’êtes plus connecté",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Reconnectez-vous, puis la recherche se recharge ici.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Connectez-vous dans la nouvelle fenêtre. La recherche se recharge ensuite ici.",
+ "Angemeldet. Die Suche lädt neu …": "Connecté. La recherche se recharge …"
 }

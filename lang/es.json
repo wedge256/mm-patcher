@@ -202,7 +202,6 @@
  "Suche wiederholen": "Repetir búsqueda",
  "Bei Miles &amp; More anmelden": "Iniciar sesión en Miles &amp; More",
  "Bei Miles &amp; More abmelden": "Cerrar sesión en Miles &amp; More",
- "Die Anmeldung läuft in einem eigenen Fenster. Sobald\nSie hierher zurückkehren, wird die Suche wiederholt. Über den Knopf lässt sie sich auch\njederzeit von Hand starten.": "El inicio de sesión se realiza en una ventana aparte. En cuanto vuelva aquí, se repite la búsqueda. También puede iniciarla en cualquier momento con el botón.",
  "Falls nichts davon hilft:": "Si nada de esto ayuda:",
  "Originalmeldung der Seite: <code>{text}</code>": "Mensaje original de la página: <code>{text}</code>",
  "Abmelden hier nicht möglich": "No se puede cerrar sesión aquí",
@@ -541,5 +540,10 @@
  "Zu viele Meldungen. In einer Minute erneut versuchen.": "Demasiados avisos. Inténtelo de nuevo en un minuto.",
  "Senden fehlgeschlagen. Später erneut versuchen.": "Error al enviar. Inténtelo de nuevo más tarde.",
  "Suche fehlgeschlagen (Sicherheitsprüfung von Cloudflare, HTTP {http}).": "La búsqueda ha fallado (comprobación de seguridad de Cloudflare, HTTP {http}).",
- "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Consulta del calendario rechazada: comprobación de seguridad de Cloudflare (HTTP {http})."
+ "Kalender-Abfrage abgewiesen: Sicherheitsprüfung von Cloudflare (HTTP {http}).": "Consulta del calendario rechazada: comprobación de seguridad de Cloudflare (HTTP {http}).",
+ "Anmelden": "Iniciar sesión",
+ "Nicht mehr angemeldet": "Ya no tiene la sesión iniciada",
+ "Neu anmelden, danach lädt die Suche hier neu.": "Inicie sesión de nuevo y la búsqueda se volverá a cargar aquí.",
+ "Anmeldung im neuen Fenster. Danach lädt die Suche hier neu.": "Inicie sesión en la nueva ventana. Después, la búsqueda se volverá a cargar aquí.",
+ "Angemeldet. Die Suche lädt neu …": "Sesión iniciada. La búsqueda se está recargando …"
 }
