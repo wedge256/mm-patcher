@@ -129,7 +129,7 @@ right of the results page.
 
 ### Other
 
-- **Dark mode**
+- **Dark mode, also in black for OLED**
 
   Ever been annoyed late at night by the glaring white interface on a bright OLED monitor and
   wondered why this site has no dark mode? Here it is.

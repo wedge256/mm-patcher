@@ -2,6 +2,33 @@
 
 [English](CHANGELOG.md)
 
+## 1.13.0 — 2027-01-01
+
+### Neu
+
+- **Schwarzes Design**
+
+### Geändert
+
+- **Dark Mode mit besseren Kontrasten**
+- **Sitzplan größer, Details per Klick auf den Sitz**
+- **Kalender auf kleinen Bildschirmen übersichtlicher**
+- **Bedienung auch per Tastatur und Screenreader**
+- **Bei Sperren stehen jetzt Grund und Dauer dabei**
+
+### Behoben
+
+- **Teils falsche Flüge bei Gabelflügen und nach schnellem Tageswechsel**
+- **Filter waren nach dem Klick auf eine andere Kabine weg**
+- **Umschalter für Gesamtpreis oder Preis pro Erwachsener tat nichts**
+- **Kalenderpreise und Suchzähler waren teils veraltet**
+- **„Wählen“ ging direkt nach dem Laden nicht**
+- **Suche war nach einer Cloudflare-Prüfung weg**
+- **Buchungsbüro „Webseite (Standard)“ wurde nicht gespeichert**
+- **„Ich fliege nicht selbst“ wurde von der Hauptseite nicht übernommen**
+- **Sitzplan blieb bei einzelnen Flugzeugen leer**
+- **Zahlreiche kleinere Fehler**
+
 ## 1.12.4 — 2026-12-04
 
 ### Geändert

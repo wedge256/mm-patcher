@@ -2,6 +2,33 @@
 
 [Deutsch](CHANGELOG.de.md)
 
+## 1.13.0 — 2027-01-01
+
+### Added
+
+- **Black theme**
+
+### Changed
+
+- **Dark mode with better contrast**
+- **Larger seat map, click a seat for details**
+- **Calendar easier to read on small screens**
+- **Works with keyboard and screen reader**
+- **Blocks now say why and for how long**
+
+### Fixed
+
+- **Sometimes wrong flights on open jaw searches and after changing days quickly**
+- **Filters were gone after clicking another cabin**
+- **The switch between total price and price per adult did nothing**
+- **Calendar prices and search counter were sometimes out of date**
+- **“Select” did not work right after loading**
+- **The search was gone after a Cloudflare check**
+- **The booking office “Website (default)” was not saved**
+- **“I am not flying myself” was not taken over from the main site**
+- **The seat map stayed empty for some aircraft**
+- **Numerous smaller bugs**
+
 ## 1.12.4 — 2026-12-04
 
 ### Changed

@@ -128,7 +128,7 @@ der Ergebnisseite.
 
 ### Sonstiges
 
-- **Dark Mode**
+- **Dark Mode, auch in Schwarz für OLED**
 
   Auch spät nachts am gleißend hellen OLED-Monitor über die strahlend weiße Oberfläche geärgert
   und sich gefragt, wieso diese Seite eigentlich keinen Dark Mode hat? Hier ist er.
